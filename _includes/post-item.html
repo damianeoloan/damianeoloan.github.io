@@ -8,7 +8,9 @@
     </h2>
   </a>
 
-  <p class="timer">{{ post.content | number_of_words | divided_by: 160 | floor | prepend: '(a ' | append: ' minute read)' }}</p>
+  <!-- Hidden reading length timer
+   <p class="timer">{{ post.content | number_of_words | divided_by: 160 | floor | prepend: '(a ' | append: ' minute read)' }}</p>
+  -->
 
-  <p>{{ post.excerpt | truncatewords: 30 }}</p>
+  <p>{{ post.excerpt | truncatewords: 40 }}</p>
 </li><!-- End blog post index item -->
